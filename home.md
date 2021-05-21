@@ -4,7 +4,7 @@ Comunidad hispano-hablantes que comparte y ayuda a que nuevos usuarios puedan ju
 
 ![Jugando en Linux](assets/JugandoEnLinux_logo.png "Jugando en Linux")
 
-1) ¿Qué es WineHQ?
+1) [¿Qué es WineHQ?](que_es_winehq.md)
 
 2) ¿Qué es Winetricks?
 
