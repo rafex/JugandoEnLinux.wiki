@@ -1,1 +1,0 @@
-# ¿qué es WineHQ?
