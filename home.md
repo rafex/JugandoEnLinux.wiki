@@ -10,7 +10,7 @@ Comunidad hispano-hablantes que comparte y ayuda a que nuevos usuarios puedan ju
 
 3) ¿Cómo instalar WineHQ y Winetricks?
   * GNU/Linux
-    * Debian
+    * [Debian](como_instalar_wine_debian)
     * Ubuntu
     * Fedora
   * macOS
